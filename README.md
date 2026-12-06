@@ -12,7 +12,7 @@
 ### Tools & Stack
 
 <p align="left">
-  <img src="https://img.icons8.com/fluent/48/sql-database.png" width="48" height="48" alt="SQL Server" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" width="48" height="48" alt="SQL Server" />
   <img src="https://img.icons8.com/color/48/power-bi-2021.png" width="48" height="48" alt="Power BI" />
   <img src="https://img.icons8.com/fluent/48/microsoft-excel-2025.png" width="48" height="48" alt="Excel & Power Query" />
   <img src="https://skillicons.dev/icons?i=python,vscode&theme=dark" alt="Python, VS Code" />
@@ -23,4 +23,4 @@
 ---
 
 ### Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/MalkAbdelmaula)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malk-abdelmaula/)
