@@ -1,4 +1,4 @@
-## Malk Abdelmawla
+## Malk Abdelmaula
 
 **Data Analyst** working across diverse domains and analytical tracks to build structured data models, ETL workflows, and KPI-driven dashboards—grounded in business context, with a strong accounting and financial foundation.
 
