@@ -1,32 +1,25 @@
-# Hi, I'm Malak Abdelmawla
+## Malak Abdelmawla
 
-Data Analyst with an accounting background, focused on turning raw data into clear data models, ETL workflows, and decision-oriented dashboards grounded in business context and KPIs.
+**Data & Financial Analyst** — Bridging accounting and financial analysis with structured data modeling, ETL workflows, and KPI-driven reporting to support practical business decisions.
 
-- **Current focus:** Building analytical workflows, financial and operational reporting, and leading the Data Analysis Committee at **HackerRank AUFS** by creating structured learning materials and sessions for beginner and intermediate learners.
-- **Work style:** Business problem and KPIs first, clean modeling and repeatable pipelines second, clear visuals third.
-- **Open to:** Data Analyst roles, internships, and collaborative analytical work (Alexandria · On-site · Hybrid · Remote).
-
----
-
-## Tools & Stack
-
-<!-- You can replace the text inside each box with clean SVG/PNG badges or icon links matching your preferred style -->
-| SQL | Power BI | Excel & Power Query | Python | Git & GitHub |
-| :---: | :---: | :---: | :---: | :---: |
-| Queries, joins, modeling & warehouse logic | Data modeling, DAX & interactive reports | Cleaning, Power Query & financial/ops sheets | Scripting, data prep & automation | Version control & project documentation |
+- **Core Focus:** Financial analysis, data modeling, ETL pipelines, and interactive dashboards.
+- **Working Approach:** Grounding every model and metric in business and financial context before building technical solutions.
+- **Leadership:** Head of the Data Analysis Committee at **HackerRank AUFS**, designing structured training materials and practical sessions for learners.
+- **Availability:** Open to Data Analyst and Financial Analyst roles or internships (Alexandria · On-site · Hybrid · Remote).
 
 ---
 
-## What I Work On
+### Tools & Stack
 
-- **Data Modeling & ETL:** Structuring messy operational and financial data into reliable tables and clear analytical layers.
-- **Dashboards & Reporting:** Designing focused views around real KPIs rather than cluttered charts.
-- **Accounting & Domain Context:** Connecting numbers to financial logic, cost, and business performance.
-- **Teaching & Community:** Breaking down data analytics concepts into practical steps for students and learners.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,python,vscode&theme=dark" alt="SQL, Python, VS Code" />
+  <img src="https://img.icons8.com/color/48/power-bi-2021.png" width="48" height="48" alt="Power BI" />
+  <img src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" width="48" height="48" alt="Excel & Power Query" />
+</p>
+
+*(SQL · Power BI · Excel & Power Query · Python · VS Code)*
 
 ---
 
-## Connect
-
-- **LinkedIn:** [linkedin.com/in/MalkAbdelmaula](https://www.linkedin.com/in/MalkAbdelmaula)
-- **GitHub:** [github.com/MalakAbdelmawla](https://github.com/MalakAbdelmawla)
+### Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/MalkAbdelmaula)
