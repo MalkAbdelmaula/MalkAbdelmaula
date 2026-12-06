@@ -1,11 +1,8 @@
 ## Malk Abdelmawla
 
-**Data Analyst** — Turning raw data into structured data models, ETL workflows, and KPI-driven dashboards across diverse domains, backed by a strong accounting and financial foundation.
+**Data Analyst** working across diverse domains and analytical tracks to build structured data models, ETL workflows, and KPI-driven dashboards—grounded in business context, with a strong accounting and financial foundation.
 
-- **Core Focus:** Data modeling, ETL pipelines, interactive dashboards, and business/financial reporting.
-- **Working Approach:** Grounding every model and metric in business context and real KPIs before building technical solutions.
-- **Leadership:** Head of the Data Analysis Committee at **HackerRank AUFS**, designing structured training materials and practical sessions for learners.
-- **Availability:** Open to Data Analyst roles and internships (Alexandria · On-site · Hybrid · Remote).
+Leading the Data Analysis Committee at **HackerRank AUFS** through content creation and practical training sessions for beginner and intermediate learners. Open to Data Analyst roles across Alexandria (on-site), hybrid, and remote setups.
 
 ---
 
@@ -23,4 +20,12 @@
 ---
 
 ### Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malk-abdelmaula/)
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/malk-abdelmaula/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:malkabdelmaula@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
